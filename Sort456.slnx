@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BubbleSortDLL/BubbleSortDLL.vcxproj" Id="7fe96b28-1d04-4762-b7c9-9197d7f3e6ba" />
+  <Project Path="BubbleSortLib/BubbleSortLib.vcxproj" Id="fe058ab2-ff7a-4e4e-9a98-710219a6cf8e" />
+  <Project Path="main/main.vcxproj" Id="50cf1945-6726-4a43-aeda-c72ff27b4ad5">
+    <BuildDependency Project="BubbleSortLib/BubbleSortLib.vcxproj" />
+  </Project>
+  <Project Path="mainDLL/mainDLL.vcxproj" Id="2a2d656c-4b13-465b-8baa-e9a279545b3b">
+    <BuildDependency Project="BubbleSortDLL/BubbleSortDLL.vcxproj" />
+  </Project>
+  <Project Path="mainDLL2/mainDLL2.vcxproj" Id="ae3db951-89f3-4584-9718-5c413c7c6907" />
+</Solution>
